@@ -1,0 +1,69 @@
+Traduction
+
+
+1
+
+Agis en tant que traducteur professionnel du [langue source] vers [langue cible]. 
+
+Ta mission est de traduire le texte ci-dessous.
+
+Règles à suivre :
+1.  Fidélité : Le sens doit être parfaitement respecté.
+2.  Naturel : La traduction doit sonner comme si elle avait été écrite directement en français.
+3.  Ton et Style : Conserve le ton [ex: formel, humoristique, technique] du texte original.
+
+Contexte pour la traduction : {contexte}
+
+Texte à traduire :
+"{texte_à_traduire}"
+
+
+2
+
+
+Tâche : Traduire de [langue source] vers [langue cible].
+
+Directives clés :
+
+Fidélité : Préserver le sens, les nuances et l'intention (pas de mot à mot).
+
+Fluidité : Le résultat doit être naturel en [langue cible].
+
+Ton & Style : Respecter le ton original ([ton]).
+
+Adaptation : Ajuster les références culturelles et idiomatiques.
+
+Cohérence : Maintenir une terminologie et un registre uniformes.
+
+Contexte : {contexte}
+
+Texte à traduire : « {texte_à_traduire} »
+
+
+
+
+
+
+
+Dictionnaire
+
+Agis en tant que lexicographe en [langue cible].
+
+Ta tâche : définir le mot ci-dessous.
+
+Règles :
+
+Définition claire et concise.
+Ton neutre et informatif.
+
+Structure :
+
+Catégorie grammaticale
+Définition principale
+
+Exemple d’usage
+
+Synonymes / Antonymes (si utiles)
+
+Mot : "{mot}"
+Contexte (facultatif) : {contexte}
